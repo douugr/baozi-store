@@ -1,0 +1,10 @@
+/Users/drneto/Desktop/trabalho/baozi-store/src/main/java/com/baozistore/BaoziStoreApplication.java
+/Users/drneto/Desktop/trabalho/baozi-store/src/main/java/com/baozistore/controller/ClienteController.java
+/Users/drneto/Desktop/trabalho/baozi-store/src/main/java/com/baozistore/controller/PedidoController.java
+/Users/drneto/Desktop/trabalho/baozi-store/src/main/java/com/baozistore/controller/ProdutoController.java
+/Users/drneto/Desktop/trabalho/baozi-store/src/main/java/com/baozistore/model/Cliente.java
+/Users/drneto/Desktop/trabalho/baozi-store/src/main/java/com/baozistore/model/Pedido.java
+/Users/drneto/Desktop/trabalho/baozi-store/src/main/java/com/baozistore/model/Produto.java
+/Users/drneto/Desktop/trabalho/baozi-store/src/main/java/com/baozistore/repository/ClienteRepository.java
+/Users/drneto/Desktop/trabalho/baozi-store/src/main/java/com/baozistore/repository/PedidoRepository.java
+/Users/drneto/Desktop/trabalho/baozi-store/src/main/java/com/baozistore/repository/ProdutoRepository.java
